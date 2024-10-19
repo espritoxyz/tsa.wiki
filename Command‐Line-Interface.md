@@ -1,0 +1,3 @@
+The main entry point to the TSA is the Command-Line Interface (CLI). It is embedded in the Unix executable script, but can also be accessed from the Main file in the `tsa-cli` module.
+
+The CLI can be used in 5 modes, including analysis for 4 languages - Tact, FunC, Fift, and TVM bitcode directly, and a separate mode for generating Blueprint tests (for now, only FunC contracts are supported). For more details, run the CLI with the `--help` option.
