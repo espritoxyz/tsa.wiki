@@ -1,6 +1,6 @@
 TSA(TON Symbolic Analyzer) is a static analysis tool based on symbolic execution and designed for smart contracts on the [TON blockchain](https://ton.org/).
 
-### Language Support:
+### Language Support
 TSA works on TVM bitcode level, so it is possible to analyze smart contracts written in any language, just need to compile it to BoC format.
 
 ### Use Cases
